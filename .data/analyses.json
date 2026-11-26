@@ -1,0 +1,288 @@
+[
+  {
+    "id": "analysis-1795353939662-f66jx",
+    "fileName": "Resume.pdf",
+    "fileSize": 5160,
+    "createdAt": "2026-11-22T13:25:39.662Z",
+    "targetRole": "frontend developer",
+    "overallScore": 51,
+    "scoreBreakdown": {
+      "atsScore": 58,
+      "contentScore": 60,
+      "skillsScore": 28,
+      "formattingScore": 70
+    },
+    "summary": "Comprehensive evaluation for frontend developer. The resume demonstrates an overall score of 51% with solid alignment in core technical proficiencies.",
+    "strengths": [
+      "Clear candidate contact information formatted for ATS indexing."
+    ],
+    "weaknesses": [
+      "Missing high-demand competencies for frontend developer: TypeScript, React, Next.js.",
+      "Bullet points could use stronger, outcome-driven metrics and action verbs.",
+      "Educational qualifications heading was not explicitly parsed."
+    ],
+    "matchedSkills": [
+      "GitHub"
+    ],
+    "missingSkills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "HTML5"
+    ],
+    "softSkills": [
+      "Problem Solving",
+      "Collaboration"
+    ],
+    "recommendations": [
+      {
+        "category": "Keywords & Skills",
+        "suggestion": "Incorporate key technical skills (TypeScript, React, Next.js) into your skills and project sections to boost ATS keyword ranking.",
+        "priority": "high"
+      },
+      {
+        "category": "Impact & Metrics",
+        "suggestion": "Quantify your accomplishments using the formula: Accomplished [X] as measured by [Y], by doing [Z].",
+        "priority": "high"
+      },
+      {
+        "category": "Action Verbs",
+        "suggestion": "Begin each job duty bullet with decisive verbs like 'Architected', 'Spearheaded', 'Optimized', or 'Automated'.",
+        "priority": "medium"
+      },
+      {
+        "category": "Professional Summary",
+        "suggestion": "Include a concise 2-3 sentence elevator pitch at the top tailored directly to your target role.",
+        "priority": "low"
+      }
+    ],
+    "atsFeedback": [
+      {
+        "check": "Contact Information",
+        "status": "pass",
+        "detail": "Email address and telephone number were clearly detected."
+      },
+      {
+        "check": "Standard Section Headings",
+        "status": "warning",
+        "detail": "Some standard section headers (Experience, Education, or Skills) may be missing."
+      },
+      {
+        "check": "Action Verbs & Impact",
+        "status": "warning",
+        "detail": "Found few strong action verbs; consider leading bullet points with verbs like 'Architected' or 'Optimized'."
+      },
+      {
+        "check": "File Format & ATS Parsability",
+        "status": "pass",
+        "detail": "Standard PDF text format parsed successfully without unreadable image blocks."
+      }
+    ],
+    "keywordDensity": [
+      {
+        "keyword": "GitHub",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "analysis-1",
+    "fileName": "Alex_Morgan_Frontend_Resume.pdf",
+    "fileSize": 142000,
+    "createdAt": "2026-11-20T13:25:39.626Z",
+    "targetRole": "Frontend Developer",
+    "overallScore": 85,
+    "scoreBreakdown": {
+      "atsScore": 88,
+      "contentScore": 82,
+      "skillsScore": 90,
+      "formattingScore": 80
+    },
+    "summary": "Strong frontend resume highlighting 4+ years of React and TypeScript experience with quantifiable metrics in web performance and design systems.",
+    "strengths": [
+      "Clear quantifiable impact (e.g. improved page load time by 34%)",
+      "Excellent coverage of modern frontend tech stack (React, Next.js, Tailwind)",
+      "Clean reverse-chronological layout with standard section headings"
+    ],
+    "weaknesses": [
+      "Could elaborate more on unit and integration testing experience (Jest, Cypress)",
+      "Lack of explicit mention of state management libraries like Redux or Zustand"
+    ],
+    "matchedSkills": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "HTML5",
+      "CSS3",
+      "Git",
+      "REST API"
+    ],
+    "missingSkills": [
+      "Jest",
+      "Cypress",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "softSkills": [
+      "Communication",
+      "Agile / Scrum",
+      "Teamwork",
+      "Problem Solving"
+    ],
+    "recommendations": [
+      {
+        "category": "Skills",
+        "suggestion": "Add automated testing libraries (e.g., Jest, React Testing Library) to your skills section to satisfy ATS requirements.",
+        "priority": "high"
+      },
+      {
+        "category": "Experience",
+        "suggestion": "Include links to live projects or your GitHub repository to demonstrate code quality.",
+        "priority": "medium"
+      },
+      {
+        "category": "Summary",
+        "suggestion": "Craft a targeted 2-sentence professional summary at the very top emphasizing your domain expertise.",
+        "priority": "low"
+      }
+    ],
+    "atsFeedback": [
+      {
+        "check": "File Format",
+        "status": "pass",
+        "detail": "Standard PDF text format parsed successfully without unreadable image blocks."
+      },
+      {
+        "check": "Contact Details",
+        "status": "pass",
+        "detail": "Full email, phone number, and LinkedIn profile detected."
+      },
+      {
+        "check": "Headings Structure",
+        "status": "pass",
+        "detail": "Standard ATS headings (Experience, Education, Skills) are present."
+      },
+      {
+        "check": "Keyword Optimization",
+        "status": "warning",
+        "detail": "Some role-critical keywords like 'Unit Testing' and 'CI/CD' are absent."
+      }
+    ],
+    "keywordDensity": [
+      {
+        "keyword": "React",
+        "count": 7
+      },
+      {
+        "keyword": "TypeScript",
+        "count": 5
+      },
+      {
+        "keyword": "Frontend",
+        "count": 4
+      },
+      {
+        "keyword": "Next.js",
+        "count": 3
+      },
+      {
+        "keyword": "Performance",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "analysis-2",
+    "fileName": "Senior_Fullstack_Engineer.pdf",
+    "fileSize": 185000,
+    "createdAt": "2026-11-18T13:25:39.627Z",
+    "targetRole": "Full Stack Developer",
+    "overallScore": 72,
+    "scoreBreakdown": {
+      "atsScore": 70,
+      "contentScore": 75,
+      "skillsScore": 76,
+      "formattingScore": 68
+    },
+    "summary": "Solid full stack engineering profile covering Node.js and React. Can be upgraded with stronger action verbs and clearer architectural accomplishments.",
+    "strengths": [
+      "Comprehensive full-stack experience spanning database design to UI",
+      "Demonstrated experience with PostgreSQL, Docker, and Node.js APIs"
+    ],
+    "weaknesses": [
+      "Multiple bullet points describe duties rather than measurable results",
+      "Two-column table formatting may cause extraction jitter on older ATS systems"
+    ],
+    "matchedSkills": [
+      "Node.js",
+      "React",
+      "JavaScript",
+      "PostgreSQL",
+      "Express",
+      "Docker",
+      "REST API",
+      "Git"
+    ],
+    "missingSkills": [
+      "AWS",
+      "Kubernetes",
+      "TypeScript",
+      "Redis"
+    ],
+    "softSkills": [
+      "Leadership",
+      "Analytical Skills",
+      "Mentorship"
+    ],
+    "recommendations": [
+      {
+        "category": "Formatting",
+        "suggestion": "Switch from a two-column table format to a single-column ATS-friendly structure.",
+        "priority": "high"
+      },
+      {
+        "category": "Content",
+        "suggestion": "Start each bullet with an active verb (e.g., 'Architected', 'Spearheaded', 'Optimized') followed by metrics.",
+        "priority": "high"
+      }
+    ],
+    "atsFeedback": [
+      {
+        "check": "File Format",
+        "status": "pass",
+        "detail": "Valid PDF format."
+      },
+      {
+        "check": "Contact Details",
+        "status": "pass",
+        "detail": "Contact information parsed cleanly."
+      },
+      {
+        "check": "Layout Readability",
+        "status": "warning",
+        "detail": "Multi-column elements may not parse consistently across all legacy ATS scanners."
+      }
+    ],
+    "keywordDensity": [
+      {
+        "keyword": "Node.js",
+        "count": 6
+      },
+      {
+        "keyword": "PostgreSQL",
+        "count": 4
+      },
+      {
+        "keyword": "API",
+        "count": 4
+      },
+      {
+        "keyword": "Docker",
+        "count": 3
+      }
+    ]
+  }
+]
