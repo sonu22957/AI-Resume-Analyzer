@@ -76,7 +76,7 @@ Use the actual variable names required by your project.
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+NEXT_PUBLIC_APP_URL=https://example.com
 
 ## 🔒 Security
 
